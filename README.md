@@ -48,10 +48,14 @@ mvn test
 mvn package
 ```
 
-Dans un premier terminal depuis le dossier contenant `config.properties`, démarrer le serveur :
+La commande `mvn package` crée aussi le JAR autonome du serveur :
+`target\reservation-salles-1.0.0-server.jar`. Le pilote PostgreSQL est inclus ; le fichier
+`config.properties` reste externe et doit se trouver dans le répertoire courant au lancement.
+
+Dans un premier terminal à la racine du projet, démarrer le serveur depuis son JAR :
 
 ```powershell
-mvn exec:java "-Dexec.args=server"
+java -jar target\reservation-salles-1.0.0-server.jar
 ```
 
 Dans un deuxième terminal depuis ce dossier, démarrer le client Swing :
