@@ -1,0 +1,5 @@
+config.properties
+target/
+logs.txt
+exports/
+backups/

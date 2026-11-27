@@ -1,0 +1,16 @@
+# Dupliquer ce fichier sous le nom config.properties et renseigner les valeurs.
+db.url=jdbc:postgresql://localhost:5432/ReservationDB
+db.user=
+db.password=
+
+# Hôte du serveur TCP utilisé par l'application cliente.
+server.host=localhost
+
+# Comptes initiaux facultatifs. Mot de passe minimum : 12 caractères.
+admin.name=
+admin.email=
+admin.password=
+
+user.name=
+user.email=
+user.password=
